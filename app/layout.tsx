@@ -1,10 +1,29 @@
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import { Geist, Geist_Mono,Sail, Playfair_Display, Lato } from "next/font/google";
 import "./globals.css";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
+});
+
+const Playfair = Playfair_Display({
+  // variable: "--font-geist-sans",
+  subsets: ["latin"],
+  style:['italic','normal']
+});
+const lato = Lato({
+  weight:["100","300","400","700"]
+  // variable: "--font-geist-sans",
+  // subsets: ["latin"],
+  // style:['italic','normal']
+});
+
+const sail = Sail({
+  weight:'400',
+  style:'normal',
+
+
 });
 
 const geistMono = Geist_Mono({
@@ -25,7 +44,7 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+        className={` ${lato.className}  antialiased`}
       >
         {children}
       </body>
